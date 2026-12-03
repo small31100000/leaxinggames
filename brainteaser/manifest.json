@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.small31100000.brainteaser",
+  "version": "0.1.0",
+  "api_version": "2.0.0",
+  "main": "dist/main.js",
+  "display_name": {
+    "zh": "脑筋急转弯",
+    "en": "Brain Teaser"
+  },
+  "description": {
+    "zh": "和了了一起转脑筋：现场编题，答案藏在题面的字里。答错不笑他，先承认他的路，再指另一条。三层提示专撬「默认想法」，降难度末步一定拆开那个弯。每天以一次「对」结束；两种「对」分开记账，都算过关。不存题库、不存题目。",
+    "en": "Play brain teasers with your child: invented on the spot, the answer hides in the wording. Three hints that pry open the default assumption; the last rung of the ladder always names the twist out loud. End each day with one 'correct'; both kinds of 'correct' count as passing. No question bank stored."
+  },
+  "enabled_by_default": true,
+  "subpackages": [{ "id": "brainteaser", "entry": "dist/tools.js" }],
+  "resources": []
+}

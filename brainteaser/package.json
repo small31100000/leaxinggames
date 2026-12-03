@@ -1,0 +1,12 @@
+{
+  "name": "brainteaser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "脑筋急转弯 - 和了了一起转脑筋，现场编题、撬默认想法、降难度末步拆弯",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.small31100000.knowledge",
+  "version": "0.1.0",
+  "api_version": "2.0.0",
+  "main": "dist/main.js",
+  "display_name": {
+    "zh": "常识题",
+    "en": "Knowledge Quiz"
+  },
+  "description": {
+    "zh": "和了了一起学常识：现场出题，答案是一个真实知识点。答对不笑他，先听他说从哪儿知道的，再讲清这个知识。三层提示专亮「从哪想起」，降难度末步一定讲清知识点。每天以一次「对」结束；两种「对」分开记账，都算过关。不存题库、不存题目。",
+    "en": "Learn general knowledge with your child: invented on the spot, the answer is a real fact. Three hints light up where to think from; the last rung always explains the fact. End each day with one 'correct'; both kinds count as passing. No question bank stored."
+  },
+  "enabled_by_default": true,
+  "subpackages": [{ "id": "knowledge", "entry": "dist/tools.js" }],
+  "resources": []
+}

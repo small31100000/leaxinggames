@@ -1,0 +1,12 @@
+{
+  "name": "riddle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "猜谜语 - 和了了玩猜谜语，现场出题、三层提示、降难度阶梯",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

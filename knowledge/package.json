@@ -1,0 +1,12 @@
+{
+  "name": "knowledge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "常识题 - 和了了一起学常识，现场出题、亮知识点、降难度末步讲清知识",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

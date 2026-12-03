@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.small31100000.riddle",
+  "version": "0.1.0",
+  "api_version": "2.0.0",
+  "main": "dist/main.js",
+  "display_name": {
+    "zh": "猜谜语",
+    "en": "Riddle"
+  },
+  "description": {
+    "zh": "和了了一起玩猜谜语：现场出题，三层提示（能吃吗→圆的吗→过节才见吗），答不出就降难度（收范围→二选一→三选一→给答案）。每天以一次「对」结束；两种「对」分开记账，都算过关。绝不直接报答案，给三层递进提示。",
+    "en": "Play riddles with your child: generate on the spot, three progressive hints (can you eat it → is it round → only seen on holidays). If stuck, lower difficulty (narrow scope → two choices → three choices → give answer). End each day with one 'correct'; both kinds of 'correct' count as passing."
+  },
+  "enabled_by_default": true,
+  "subpackages": [{ "id": "riddle", "entry": "dist/tools.js" }],
+  "resources": []
+}
